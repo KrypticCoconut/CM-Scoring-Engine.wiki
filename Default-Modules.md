@@ -9,7 +9,7 @@
 All of these have a Type Var, the type basically defines how many commands the function has to check for so for example, Type `Single` only has one command but if you have type `Multi`, it will take more than one commands inputs separated by a `,`, no spaces, like `echo first command,echo second command` and the function has to give true for all the commands, if its true for 2 but not for the 3rd, it will return a error, there are 3 total
 
 | Type Name  | Desc | command Example Usage |
-| ------------- | ------------- |
+| ------------- | ------------- |-------------
 | Single | Function has to return true for a single command  | echo hi
 | Multi  | Function has to return true for a multiple (more than 1) command  | echo hi,echo bye
 | OneOrOther  | Function has to return true for one of the commands |echo hi,echo-bye
