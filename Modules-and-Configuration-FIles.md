@@ -20,10 +20,10 @@ lets disect this config file
 
 `Function = IfOutputIsqualTo` is the module, this function takes the inputs `type, commands and results`, what this function takes is, a command (`commands` parameter in the config), a result, the result is what the command output should be, so if the command output = result, it gives the points, the `Type` param is a bit more complex, it describes how many commands it should take - more of that in the next page
 At face value this might seem pretty useless but you can use it to check if a fileperm has been altered or is there a file in dir etc
+The command here is `echo hi` and the result is `hi\n` so it will always be true
 
-Note: The command here is `echo hi` and the result is `hi\n` so it will always be true
+**all of the sections need to have a description and point input, the program will give a error without them**
 
-all of the sections need to have a description and point input, the program will give a error without them
 `description` is the description of the vuln
 
 `points` is the points given on completion
