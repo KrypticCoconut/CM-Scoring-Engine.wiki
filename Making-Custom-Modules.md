@@ -28,6 +28,30 @@ the full code for that module is
     else:
         print("Unknown type of type, exiting...")
         sys.exit()
+
+    if(Type == "Single"):
+        try:
+            subprocess.check_output(str(config[section]["commands"]).split(",")[0], shell=True)
+            print("hi")
+            return True
+            print("he")
+        except subprocess.CalledProcessError:
+            return False
+    elif(Type == "Multi"):
+            for command in str(config[section]["commands"]).split(","):
+                try:
+                    subprocess.check_output(command, shell=True)
+                except subprocess.CalledProcessError:
+                    return False
+            return True
+    elif(Type == "OneOrOther"):
+            for command in str(config[section]["commands"]).split(","):
+                try:
+                    subprocess.check_output(command, shell=True)
+                    return True
+                except subprocess.CalledProcessError:
+                    pass 
+            return False
 ```
 
 but we can condense it to its essentials 
