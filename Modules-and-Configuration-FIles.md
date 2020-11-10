@@ -23,6 +23,7 @@ At face value this might seem pretty useless but you can use it to check if a fi
 
 Note: The command here is `echo hi` and the result is `hi\n` so it will always be true
 
+all of the sections need to have a description and point input, the program will give a error without them
 `description` is the description of the vuln
 
 `points` is the points given on completion
