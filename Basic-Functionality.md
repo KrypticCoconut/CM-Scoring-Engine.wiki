@@ -1,0 +1,3 @@
+So in CM-Engine, you can make questions/vulns and the scoring engine calculates if the vuln is fixed by using modules, this all is declared in the config.ini file, the modules have inputs which is also in the config.ini file, you can also create your own module
+
+Continue to the [Modules-and-Configuration-FIles](https://github.com/PineMaster/CM-Scoring-Engine/wiki/Modules-and-Configuration-FIles) page to learn more about how to edit config files and modules to add questions and vulns
