@@ -34,5 +34,7 @@ we get this in our HTML file![](https://i.imgur.com/ZnUNZ7Q.png)
 
 As we expect, 20 total points can be gained and we gained those, the negative are when you make the points a negative value and the extra is when the points gained from question are 0
 
+You can add more sections to this and make a practice image :D
+
 
 Next is all the default modules I have build right now
