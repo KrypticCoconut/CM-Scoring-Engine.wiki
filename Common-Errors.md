@@ -1,0 +1,3 @@
+### The name org.freedesktop.Notifications was not provided by any .service files
+
+Sometimes your preconfigured DE doesn't come with a notification manager so the program gives this error, you need to install a external notif manager (https://wiki.archlinux.org/index.php/Desktop_notifications), one is `dunst` it doesn't look much good but its easy too install so I will use it `sudo apt-get install dunst`
