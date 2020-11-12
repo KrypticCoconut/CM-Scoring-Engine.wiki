@@ -1,3 +1,11 @@
 ### The name org.freedesktop.Notifications was not provided by any .service files
 
-Sometimes your preconfigured DE doesn't come with a notification manager so the program gives this error, you need to install a external notif manager (https://wiki.archlinux.org/index.php/Desktop_notifications), one is `dunst` it doesn't look much good but its easy too install so I will use it `sudo apt-get install dunst`
+
+You might come across this when testing your config
+This is because the program couldn't find your user's dbus address - likely because you ran it as sudo, just export your user's dbus and stuff
+
+```
+export XAUTHORITY=/run/user/<userid>/gdm/Xauthority && export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/<userid>/bus && export DISPLAY=:0 && sudo python3 /home/krypt/CM-Scoring-Engine/MainEngine.py
+```
+
+replace the <userid> with the user id of the user you are testing on
