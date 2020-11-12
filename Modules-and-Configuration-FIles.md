@@ -28,7 +28,7 @@ The command here is `echo hi` and the result is `hi\n` so it will always be true
 
 `points` is the points given on completion
 
-All things combined, when we run the `MainEngine.py` by `sudo python3 MainEngine.py` 
+All things combined, when we run the `MainEngine.py` by `python3 MainEngine.py`  *Dont use sudo btw
 we get this in our HTML file![](https://i.imgur.com/ZnUNZ7Q.png)
 
 
