@@ -10,7 +10,7 @@ here are the pages and in order you should review them:
 
 [default modules](https://github.com/PineMaster/CM-Scoring-Engine/wiki/Default-Modules) - default modules that I made
 
-[Common Errorss](https://github.com/PineMaster/CM-Scoring-Engine/wiki/Modules-and-Configuration-FIles) - Common bugs/errors you might encounter
+[Common Errorss](https://github.com/PineMaster/CM-Scoring-Engine/wiki/Common-Errors) - Common bugs/errors you might encounter
 
 [Custom Modules](https://github.com/PineMaster/CM-Scoring-Engine/wiki/Making-Custom-Modules) - How to Make custom modules
 
