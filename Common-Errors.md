@@ -3,7 +3,7 @@
 
 You might come across this when testing your config
 This is because the program couldn't find your user's dbus address - likely because you ran it as sudo
-This is a tricky problem to solve because we can really use ```sudo export...``` (we can do that but with sudo su) so basically you can 2 choices do ```sudo su``` and start testing, otherwise change the file permissions and use non sudo for testing, I don't recc the `sudo su` so I won't document it here but yeah use normal `python3 MainEngine.py`
+Exporting should in their work but it doesn't, so we simply using dunst `sudo apt-get install dunst`
 
 ### GLib.Error: g-io-error-quark: The connection is closed (18)
 
