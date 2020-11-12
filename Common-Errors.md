@@ -8,4 +8,3 @@ Exporting should in their work but it doesn't, so we simply using dunst `sudo ap
 ### GLib.Error: g-io-error-quark: The connection is closed (18)
 
 dbus isn't working correctly - isn't resolved yet, I'm not sure how to fix this - reinstall maybe idk
-https://stackoverflow.com/questions/53851945/pydbus-reconnection-after-target-is-rebooted
