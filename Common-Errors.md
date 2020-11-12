@@ -2,10 +2,6 @@
 
 
 You might come across this when testing your config
-This is because the program couldn't find your user's dbus address - likely because you ran it as sudo, just export your user's dbus and stuff and then use it with sudo
+This is because the program couldn't find your user's dbus address - likely because you ran it as sudo
+This is a tricky problem to solve because we can really use ```sudo export...``` (we can do that but with sudo su) so basically you can 2 choices do ```sudo su``` and start testing, otherwise change the file permissions and use non sudo for testing, I don't recc the `sudo su` so I won't document it here but yeah use normal `python3 MainEngine.py`
 
-```
-sudo export XAUTHORITY=/run/user/<userid>/gdm/Xauthority && export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/<userid>/bus && export DISPLAY=:0 && sudo python3 /home/krypt/CM-Scoring-Engine/MainEngine.py
-```
-
-replace the <userid> with the user id of the user you are testing on
